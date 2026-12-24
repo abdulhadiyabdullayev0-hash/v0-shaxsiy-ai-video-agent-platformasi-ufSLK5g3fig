@@ -1,12 +1,18 @@
 {
-  "name": "my-project",
-  "version": "0.1.0",
+  "name": "ai-video-studio",
+  "version": "0.2.0",
   "private": true,
+  "description": "Shaxsiy AI video agent: g'oyadan tayyor 9:16 videogacha — ssenariy, ovoz, kadr, subtitr va FFmpeg montaji",
   "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=20.9"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "render:demo": "node scripts/render-demo.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
